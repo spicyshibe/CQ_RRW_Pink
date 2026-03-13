@@ -24,7 +24,7 @@ namespace PraktikumADO
         private void Koneksi()
         {
             conn = new SqlConnection(
-                "Data Source=DESKTOPSCRRHRM\\LENOVO;Initial Catalog=DBAkademikADO;Integrated Security=True");
+                "Data Source=DESKTOP-SCRRHRM;Initial Catalog=DBAkademikADO;Integrated Security=True");
         }
         private void label1_Click(object sender, EventArgs e)
         {
@@ -103,7 +103,7 @@ namespace PraktikumADO
 
                 string query = "UPDATE Mahasiswa SET Alamat='Yogyakarta' WHERE NIM = '23110100001'";
                 cmd = new SqlCommand(query, conn);
-                int hasil = (int)cmd.ExecuteScalar();
+                int hasil = (int)cmd.ExecuteNonQuery();
 
                 MessageBox.Show("Jumlah baris terpengaruh : " + hasil);
 
@@ -114,5 +114,7 @@ namespace PraktikumADO
                 MessageBox.Show(ex.Message);
             }
         }
+
+        
     }
 }
