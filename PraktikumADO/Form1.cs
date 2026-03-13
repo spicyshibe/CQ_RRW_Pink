@@ -36,9 +36,18 @@ namespace PraktikumADO
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnConnect_Click(object sender, EventArgs e)
         {
-
+            try
+            { 
+                Koneksi();
+                conn.Open();
+                MessageBox.Show("Koneksi Ke Database Berhasil");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }
