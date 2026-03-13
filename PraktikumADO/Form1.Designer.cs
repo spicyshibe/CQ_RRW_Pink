@@ -49,7 +49,7 @@
             // textBox1
             // 
             this.textBox1.Location = new System.Drawing.Point(102, 59);
-            this.textBox1.Name = "txtHasil";
+            this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(610, 22);
             this.textBox1.TabIndex = 1;
             // 
@@ -66,7 +66,7 @@
             // button2
             // 
             this.button2.Location = new System.Drawing.Point(237, 324);
-            this.button2.Name = "btnHitungMhs";
+            this.button2.Name = "btnHitungMHS";
             this.button2.Size = new System.Drawing.Size(145, 49);
             this.button2.TabIndex = 3;
             this.button2.Text = "Hitung MHS";
@@ -81,6 +81,7 @@
             this.button3.TabIndex = 4;
             this.button3.Text = "Hitung MK";
             this.button3.UseVisualStyleBackColor = true;
+            this.button3.Click += new System.EventHandler(this.btnHitungMK_Click);
             // 
             // button4
             // 
@@ -90,6 +91,7 @@
             this.button4.TabIndex = 5;
             this.button4.Text = "Update";
             this.button4.UseVisualStyleBackColor = true;
+            this.button4.Click += new System.EventHandler(this.btnUpdate_Click);
             // 
             // Form1
             // 
