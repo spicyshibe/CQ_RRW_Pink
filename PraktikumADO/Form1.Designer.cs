@@ -41,9 +41,9 @@
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(52, 59);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(44, 16);
+            this.label1.Size = new System.Drawing.Size(45, 16);
             this.label1.TabIndex = 0;
-            this.label1.Text = "label1";
+            this.label1.Text = "HASIL";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // textBox1
@@ -59,23 +59,24 @@
             this.button1.Name = "btnConnect";
             this.button1.Size = new System.Drawing.Size(152, 49);
             this.button1.TabIndex = 2;
-            this.button1.Text = "button1";
+            this.button1.Text = "Connect DB";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.btnConnect_Click);
             // 
             // button2
             // 
             this.button2.Location = new System.Drawing.Point(237, 324);
-            this.button2.Name = "button2";
+            this.button2.Name = "btnHitungMhs";
             this.button2.Size = new System.Drawing.Size(145, 49);
             this.button2.TabIndex = 3;
             this.button2.Text = "button2";
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.btnHitungMhs_Click);
             // 
             // button3
             // 
             this.button3.Location = new System.Drawing.Point(405, 324);
-            this.button3.Name = "button3";
+            this.button3.Name = "btnHirungMK";
             this.button3.Size = new System.Drawing.Size(145, 49);
             this.button3.TabIndex = 4;
             this.button3.Text = "button3";
@@ -84,7 +85,7 @@
             // button4
             // 
             this.button4.Location = new System.Drawing.Point(574, 324);
-            this.button4.Name = "button4";
+            this.button4.Name = "btnUpdate";
             this.button4.Size = new System.Drawing.Size(138, 49);
             this.button4.TabIndex = 5;
             this.button4.Text = "button4";
